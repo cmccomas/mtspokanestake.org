@@ -46,3 +46,125 @@
   title: Friendship Park Ward Conference
   location: Sitka Building
   details: Stake presidency and stake council attend. No stake speaker in this ward this month.
+
+# 2027 temple recommend interviews at the stake center.
+# Fast Sunday at 3:00 PM (2nd Sunday in April and October for general conference,
+# and in December for stake conference). 4th Thursday at 7:00 PM (3rd Thursday in
+# November for Thanksgiving).
+- date: 2027-01-03
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-01-28
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-02-07
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-02-25
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-03-07
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-03-25
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-04-11
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday, moved to the second Sunday because of general conference.
+- date: 2027-04-22
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-05-02
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-05-27
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-06-06
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-06-24
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-07-04
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-07-22
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-08-01
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-08-26
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-09-05
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-09-23
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-10-10
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday, moved to the second Sunday because of general conference.
+- date: 2027-10-28
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+- date: 2027-11-07
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday.
+- date: 2027-11-18
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+  details: Third Thursday this month because of Thanksgiving.
+- date: 2027-12-12
+  title: Temple Recommend Interviews
+  time: "3:00 PM"
+  location: Stake Center
+  details: Fast Sunday, moved to the second Sunday because of stake conference.
+- date: 2027-12-23
+  title: Temple Recommend Interviews
+  time: "7:00 PM"
+  location: Stake Center
+
+# 2027 stake conferences (details on the Stake Conference page)
+- date: 2027-05-15
+  endDate: 2027-05-16
+  title: Stake Conference
+- date: 2027-12-04
+  endDate: 2027-12-05
+  title: Stake Conference

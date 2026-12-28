@@ -19,7 +19,7 @@ const nav = [
   { href: "/stake-conference", label: "Stake Conference" },
   { href: "/high-council", label: "High Council" },
   ...(hasResources ? [{ href: "/resources", label: "Resources" }] : []),
-  { href: "https://calendar.churchofjesuschrist.org", label: "Calendar" },
+  { href: "/calendar", label: "Calendar" },
 ];
 const isExternal = (href: string) => href.startsWith("http");
 const isActive = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
@@ -38,12 +38,13 @@ const updated = new Intl.DateTimeFormat("en-US", {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description ?? site.tagline ?? site.name} />
-    <meta name="theme-color" content="#1d4a33" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#034a7e" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -52,9 +53,7 @@ const updated = new Intl.DateTimeFormat("en-US", {
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="/" aria-label={`${site.name} home`}>
-          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-            <path d="M3 25 13 9l5 7.5L21.5 12 29 25Z" fill="currentColor" />
-          </svg>
+          <img class="brand-mark" src="/logo.png" alt="" width="48" height="48" />
           <span>{site.name}</span>
         </a>
         <nav aria-label="Main" class="site-nav">
@@ -137,20 +136,22 @@ const updated = new Intl.DateTimeFormat("en-US", {
 
 <style is:global>
   :root {
-    --bg: #f7f5f0;
+    /* Colors from the stake logo: navy, river blue, and mountain gray. */
+    --bg: #f4f6f8;
     --surface: #ffffff;
-    --ink: #1c2620;
-    --muted: #59635c;
-    --line: rgb(28 38 32 / 0.1);
-    --line-strong: rgb(28 38 32 / 0.16);
-    --accent: #1d4a33;
-    --accent-ink: #163a28;
-    --accent-soft: #e6eee8;
-    --date: #7a5410;
-    --callout: #f5edd6;
-    --callout-line: rgb(122 84 16 / 0.2);
+    --ink: #17222d;
+    --muted: #56616b;
+    --line: rgb(23 34 45 / 0.1);
+    --line-strong: rgb(23 34 45 / 0.16);
+    --accent: #034a7e;
+    --accent-ink: #02375f;
+    --accent-soft: #e2f1f8;
+    --river: #0aa2dc;
+    --date: #0b6596;
+    --callout: #e2f2f6;
+    --callout-line: rgb(10 162 220 / 0.28);
     --radius: 12px;
-    --serif: "Newsreader", Georgia, serif;
+    --serif: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
     --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
   }
   * {
@@ -205,6 +206,7 @@ const updated = new Intl.DateTimeFormat("en-US", {
   .site-header {
     background: var(--accent);
     color: #fff;
+    border-bottom: 4px solid var(--river);
   }
   /* Two rows at every width: name, then links. Seven links never fit beside the name. */
   .header-inner {
@@ -221,7 +223,9 @@ const updated = new Intl.DateTimeFormat("en-US", {
     gap: 10px;
     color: #fff;
     text-decoration: none;
-    font: 600 1.25rem/1.2 var(--serif);
+    font: 700 1.5rem/1.1 var(--serif);
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
     flex-shrink: 0;
     user-select: none;
   }
@@ -229,10 +233,10 @@ const updated = new Intl.DateTimeFormat("en-US", {
     color: #fff;
   }
   .brand-mark {
-    width: 26px;
-    height: 26px;
+    width: 48px;
+    height: 48px;
     flex-shrink: 0;
-    color: #cfe0d4;
+    border-radius: 50%;
   }
   .site-nav {
     margin-left: -12px;
@@ -299,19 +303,19 @@ const updated = new Intl.DateTimeFormat("en-US", {
   h2,
   h3 {
     font-family: var(--serif);
-    font-weight: 500;
+    font-weight: 600;
     line-height: 1.2;
     color: var(--ink);
     text-wrap: balance;
   }
   h1 {
     font-size: clamp(2rem, 5vw, 2.6rem);
-    letter-spacing: -0.015em;
+    letter-spacing: 0;
     margin: 0 0 10px;
   }
   h2 {
     font-size: 1.45rem;
-    letter-spacing: -0.01em;
+    letter-spacing: 0.005em;
     margin: 0;
   }
   h3 {
