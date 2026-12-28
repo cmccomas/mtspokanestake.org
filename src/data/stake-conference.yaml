@@ -20,4 +20,11 @@
 #       date: 2026-11-15
 #       time: "10:00 AM"
 #       assignments: []
-[]
+- name: May 2027 Stake Conference
+  date: 2027-05-15
+  endDate: 2027-05-16
+  notes: Program and assignments to come.
+- name: December 2027 Stake Conference
+  date: 2027-12-04
+  endDate: 2027-12-05
+  notes: Program and assignments to come.

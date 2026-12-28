@@ -8,8 +8,14 @@ const events = getEvents();
 ---
 
 <Base title="Calendar" description="Upcoming stake events and activities.">
+  <div class="page-head">
   <h1>Calendar</h1>
-  <p class="lede">Stake events and activities.</p>
+  <p class="lede">
+    Stake events, activities and temple recommend interviews. Ward and stake events are also on
+    the{" "}
+    <a href="https://calendar.churchofjesuschrist.org" target="_blank" rel="noopener">Church calendar</a>.
+  </p>
+  </div>
   <Timeline count={events.length} empty="No upcoming events posted yet." pastLabel="Past events">
     {
       events.map((e) => (
