@@ -4,63 +4,7 @@
 #   wards: [Greenbluff Ward, West Valley Ward]
 #   stewardships: [Young Men, Stake Building Coordinator]
 #   notes: Also serves on the stake missionary committee
-
-# Stake presidency
-- name: President Sanders
-  stewardships: [Relief Society, Patriarch, Bishops]
-  notes: Stake president
-- name: President McComas
-  stewardships: [Melchizedek Priesthood advancement for youth, Budget and expenses]
-  notes: First counselor in the stake presidency
-- name: President Barton
-  stewardships: [Elders quorum presidencies, Melchizedek Priesthood advancement for prospective elders, Audit committee]
-  notes: Second counselor in the stake presidency
-
-# High council
-- name: Brother Clint Andersen
-  wards: [Spokane River YSA]
-  stewardships: [Stake Sunday School president]
-  notes: Reports to President McComas
-- name: Brother Robert Brandt
-  wards: [Beacon Hill Ward]
-  stewardships: [Prospective elders, Addiction Recovery Program, Self-reliance]
-  notes: Reports to President Barton
-- name: Brother Bendi Elanzo
-  wards: [Friendship Park Ward]
-  stewardships: [Friendship Park ministering and priesthood advancement, EnglishConnect, Translation]
-  notes: Reports to President Barton
-- name: Brother Tyson Frodin
-  wards: [Peone Creek Ward]
-  stewardships: [Single adults, Stake activities]
-  notes: Reports to President McComas
-- name: Brother Regan Hardy
-  wards: [Morgan Acres Ward]
-  stewardships: [Missionary work]
-  notes: Reports to President Barton
-- name: Brother Jeff Howell
-  wards: [West Valley Ward]
-  stewardships: [Young Women, Communication, Technology]
-  notes: Reports to President McComas
-- name: Brother Josh Hunt
-  wards: [Foothills Ward]
-  stewardships: [Temple and family history]
-  notes: Reports to President Barton
-- name: Brother Brian McKell
-  wards: [Friendship Park Ward]
-  stewardships: [Primary and adult athletics, Friendship Park temple preparation]
-  notes: Reports to President McComas
-- name: Brother John Leppert
-  wards: [Spokane River YSA]
-  stewardships: [Young single adults, Institute, Returning missionaries]
-  notes: Reports to President Barton
-- name: Brother Brandon Michaelsen
-  stewardships: [Young Men, Seminary]
-  notes: Reports to President McComas
-- name: Brother Eskiel Moreang
-  wards: [Greenbluff Ward]
-  stewardships: [BYU-Pathway, Friendship Park bishopric communication]
-  notes: Reports to President Barton
-- name: Brother Ben Ward
-  wards: [Friendship Park Ward]
-  stewardships: [Friendship Park temple preparation, Music, Physical facilities]
-  notes: Reports to President McComas
+#
+# Cleared for now while assignments are updated at the next high council meeting.
+# The previous list is in the site history if it is needed again.
+[]
